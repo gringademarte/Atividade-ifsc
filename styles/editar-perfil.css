@@ -39,7 +39,7 @@
     width: 9rem;
     height: 9rem;
     background-color: var(--vark-claro);
-    box-shadow: 0 0 0 4px #fff, 0 0 0 10px var(--vark);
+    box-shadow: 0 0 0 4px var(--cartao), 0 0 0 10px var(--vark);
 }
 
 .btn-upload {

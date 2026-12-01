@@ -35,6 +35,30 @@ const perfil = perfis[salvo] ? salvo : "visual";
 
 document.documentElement.dataset.vark = perfil;
 
+let tema = localStorage.getItem("tema") === "dark" ? "dark" : "light";
+document.documentElement.dataset.bsTheme = tema;
+
+function mostrarTema() {
+    const escuro = tema === "dark";
+    document.querySelectorAll("[data-tema]").forEach((el) => el.checked = escuro);
+    document.querySelectorAll("[data-tema-nome]").forEach((el) => el.textContent = escuro ? "Escuro" : "Claro");
+    document.querySelectorAll("[data-tema-icone]").forEach((el) => {
+        el.className = escuro ? "bi bi-moon text-azul" : "bi bi-sun icone-sol";
+    });
+}
+
+function iniciarTema() {
+    mostrarTema();
+    document.querySelectorAll("[data-tema]").forEach((chave) => {
+        chave.addEventListener("change", () => {
+            tema = chave.checked ? "dark" : "light";
+            localStorage.setItem("tema", tema);
+            document.documentElement.dataset.bsTheme = tema;
+            mostrarTema();
+        });
+    });
+}
+
 function calcularPerfil(respostas) {
     let melhor = "visual";
     let maior = -1;
@@ -162,6 +186,7 @@ function iniciarCarrossel(carrossel) {
 
 document.addEventListener("DOMContentLoaded", () => {
     mostrarPerfil();
+    iniciarTema();
     iniciarAvisos();
     document.querySelectorAll(".carrossel").forEach(iniciarCarrossel);
     const teste = document.querySelector("#teste-vark");

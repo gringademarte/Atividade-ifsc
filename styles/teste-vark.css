@@ -35,7 +35,7 @@
 .numero {
     width: 2.25rem;
     height: 2.25rem;
-    background-color: #fff;
+    background-color: var(--cartao);
     color: var(--cinza);
     border: 2px solid var(--borda);
 }
