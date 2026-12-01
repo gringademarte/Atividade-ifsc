@@ -1,0 +1,108 @@
+.titulo {
+    font-size: 1.5rem;
+}
+
+.btn-voltar {
+    width: 2.75rem;
+    height: 2.75rem;
+    background-color: var(--campo);
+    transition: background-color 0.15s;
+}
+
+.btn-voltar:hover {
+    background-color: var(--borda);
+}
+
+.btn-voltar i {
+    font-size: 1.25rem;
+}
+
+.secao {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+}
+
+.media-geral {
+    background-color: var(--campo);
+    border-radius: 1.5rem;
+    padding: 1rem 1.25rem;
+}
+
+.tabela-boletim {
+    border: 2px solid var(--borda);
+    border-radius: 1.5rem;
+}
+
+.tabela-boletim .table {
+    table-layout: fixed;
+    --bs-table-color: var(--texto);
+    --bs-table-bg: transparent;
+}
+
+.tabela-boletim th,
+.tabela-boletim td {
+    border-bottom: 2px solid var(--borda);
+    vertical-align: middle;
+    font-weight: 900;
+}
+
+.tabela-boletim td {
+    padding: 0.875rem 0;
+}
+
+.tabela-boletim th {
+    padding: 0.75rem 0;
+    background-color: var(--superficie);
+    color: var(--cinza);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 0;
+}
+
+.tabela-boletim tr > :first-child {
+    padding-left: 1.25rem;
+}
+
+.tabela-boletim tr > :last-child {
+    padding-right: 1.25rem;
+}
+
+.tabela-boletim tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.tabela-boletim td.text-cinza {
+    color: var(--cinza);
+}
+
+.nota {
+    display: inline-block;
+    min-width: 3.5rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: 0.75rem;
+    text-align: center;
+}
+
+.nota-baixa {
+    background-color: var(--vermelho-claro);
+    color: var(--vermelho);
+}
+
+.nota-alta {
+    background-color: var(--verde-claro);
+    color: var(--verde);
+}
+
+.btn-baixar {
+    position: absolute;
+    right: 1.25rem;
+    bottom: 7rem;
+    z-index: 20;
+    width: 3.5rem;
+    box-shadow: 0 1px 2px rgba(30, 41, 59, 0.04), 0 8px 24px -12px rgba(30, 41, 59, 0.12);
+}
+
+.btn-baixar i {
+    font-size: 1.5rem;
+}

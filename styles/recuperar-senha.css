@@ -1,0 +1,22 @@
+.phone .conteudo {
+    gap: 1.25rem;
+    padding: 0 2rem 6rem;
+}
+
+.btn-voltar {
+    width: 2.75rem;
+    height: 2.75rem;
+    background-color: var(--campo);
+    color: var(--texto);
+    font-size: 1.25rem;
+    transition: background-color 0.15s;
+}
+
+.btn-voltar:hover {
+    background-color: var(--borda);
+    color: var(--texto);
+}
+
+.titulo {
+    font-size: 1.875rem;
+}

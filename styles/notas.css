@@ -1,0 +1,46 @@
+.voltar {
+    width: 2.75rem;
+    height: 2.75rem;
+    background-color: var(--campo);
+    font-size: 1.25rem;
+}
+
+.voltar:hover {
+    background-color: var(--borda);
+}
+
+.tabela-notas {
+    border: 2px solid var(--borda);
+    border-radius: 1.5rem;
+}
+
+.cabecalho {
+    background-color: var(--superficie);
+    padding: 0.75rem 1.25rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+}
+
+.linha-nota {
+    padding: 0.875rem 1.25rem;
+}
+
+.linha-nota + .linha-nota {
+    border-top: 2px solid var(--borda);
+}
+
+.nota {
+    min-width: 3.5rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: 0.75rem;
+}
+
+.nota-ok {
+    background-color: var(--verde-claro);
+    color: var(--verde);
+}
+
+.nota-baixa {
+    background-color: var(--vermelho-claro);
+    color: var(--vermelho);
+}

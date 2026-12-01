@@ -1,0 +1,44 @@
+.topo {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 2px solid var(--borda);
+}
+
+.icone-topo {
+    font-size: 1.5rem;
+    line-height: 1;
+    color: var(--vark-escuro);
+}
+
+.lista-notificacoes li + li {
+    border-top: 2px solid var(--borda);
+}
+
+.lista-notificacoes li.nao-lida {
+    background-color: var(--superficie);
+}
+
+.min-w-0 { min-width: 0; }
+
+.icone-notificacao {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+}
+
+.icone-vermelho { background-color: var(--vermelho-claro); color: var(--vermelho); }
+.icone-azul { background-color: var(--azul-claro); color: var(--azul); }
+.icone-vark { background-color: var(--vark-claro); color: var(--vark-escuro); }
+.icone-verde { background-color: var(--verde-claro); color: var(--verde); }
+
+.hora {
+    font-size: 0.75rem;
+    white-space: nowrap;
+}
+
+.ponto {
+    width: 0.625rem;
+    height: 0.625rem;
+    background-color: var(--azul);
+}

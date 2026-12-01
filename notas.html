@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira suas notas no Prisma.">
+    <title>Notas — Prisma</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/notas.css">
+    <script src="js/vark.js"></script>
+</head>
+
+<body class="d-flex align-items-center justify-content-center min-vh-100">
+
+    <div class="phone bg-white d-flex flex-column w-100">
+
+        <main class="conteudo">
+
+            <div class="d-flex align-items-center gap-3 px-4 pt-4">
+                <a href="perfil.html" aria-label="Voltar" class="voltar rounded-circle d-flex align-items-center justify-content-center text-reset text-decoration-none">
+                    <i class="bi bi-arrow-left"></i>
+                </a>
+                <h1 class="fs-4 fw-black mb-0">Notas</h1>
+            </div>
+
+            <div class="px-4 pt-4">
+                <div class="tabela-notas overflow-hidden bg-white">
+                    <div class="row g-0 cabecalho text-uppercase fw-black text-cinza">
+                        <span class="col">Matéria</span>
+                        <span class="col text-center">Trimestre</span>
+                        <span class="col text-end">Nota</span>
+                    </div>
+                    <ul class="list-unstyled mb-0">
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">MTM</span>
+                        <span class="col text-center text-cinza">1º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-baixa">5,0</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">POR</span>
+                        <span class="col text-center text-cinza">1º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-ok">8,0</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">GEO</span>
+                        <span class="col text-center text-cinza">1º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-ok">9,0</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">HIS</span>
+                        <span class="col text-center text-cinza">1º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-baixa">6,0</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">HIS</span>
+                        <span class="col text-center text-cinza">2º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-ok">8,0</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">MTM</span>
+                        <span class="col text-center text-cinza">2º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-ok">10,0</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">MTM</span>
+                        <span class="col text-center text-cinza">3º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-baixa">6,0</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">GEO</span>
+                        <span class="col text-center text-cinza">2º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-ok">9,5</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">EDF</span>
+                        <span class="col text-center text-cinza">1º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-ok">8,5</span></span>
+                    </li>
+                    <li class="row g-0 align-items-center fw-black linha-nota">
+                        <span class="col">ING</span>
+                        <span class="col text-center text-cinza">1º</span>
+                        <span class="col text-end"><span class="nota d-inline-block text-center nota-baixa">4,5</span></span>
+                    </li>
+                    </ul>
+                </div>
+                <p class="mt-3 px-1 small fw-semibold text-cinza">Notas a partir de 7,0 aparecem em verde.</p>
+            </div>
+
+        </main>
+
+        <nav class="nav-inferior"><ul class="list-unstyled d-flex justify-content-around align-items-center mb-0"><li><a href="perfil.html" class="ativo"><i class="bi bi-person"></i>Perfil</a></li><li><a href="notificacoes.html"><i class="bi bi-bell"></i>Notificações</a></li><li><a href="home.html"><i class="bi bi-house"></i>Home</a></li><li><a href="aulas.html"><i class="bi bi-book"></i>Aulas</a></li><li><a href="suporte.html"><i class="bi bi-headphones"></i>Suporte</a></li></ul></nav>
+
+    </div>
+
+</body>
+
+</html>
